@@ -1,24 +1,151 @@
-# 💫 About Me:
-👋 Hi, I'm Amit Kumar!<br><br>🚀 A passionate Full Stack Developer specializing in the MERN Stack, currently pursuing my B.Tech in Computer Science.<br><br>💻 I enjoy building scalable web applications, exploring microservices architecture, and integrating AI into real-world projects.<br><br>🌱 Currently exploring System Design, Data Structures & Algorithms, TypeScript, and Cloud Technologies.<br><br>🔭 Building projects that solve real-world problems and continuously improving my development skills.<br><br>⚡ I believe in learning by building, experimenting, and never stopping.
+<!--
+  FROSTBYTE — GitHub profile README
+  Keep this file in the root of the repository named exactly: Amit-Mahaseth
+--><div align="center">  <img src="./assets/frostbyte-banner.svg" alt="Frostbyte — Amit Kumar, Full Stack Developer" width="100%" />
+  <h3>❄️ Building through curiosity. Shipping through consistency. ❄️</h3>  <p>
+    <a href="https://github.com/Amit-Mahaseth">
+      <img src="https://img.shields.io/badge/GitHub-Amit--Mahaseth-17283d?style=flat-square&logo=github&logoColor=eaf8ff" alt="GitHub" />
+    </a>
+    <a href="https://linkedin.com/in/amit-kumar-359b24371">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-17283d?style=flat-square&logo=linkedin&logoColor=a5d8ff" alt="LinkedIn" />
+    </a>
+    <a href="https://x.com/Amit_Mahaseth_">
+      <img src="https://img.shields.io/badge/X-Follow-17283d?style=flat-square&logo=x&logoColor=eaf8ff" alt="X" />
+    </a>
+    <a href="mailto:amitmahaseth2004@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Say_hello-17283d?style=flat-square&logo=gmail&logoColor=f0a45d" alt="Email" />
+    </a>
+  </p>  <p><code>FULL STACK</code> &nbsp; <code>MERN</code> &nbsp; <code>BACKEND</code> &nbsp; <code>CREATIVE ENGINEERING</code></p></div>01 — The person behind the commits
+Hey, I'm Amit Kumar — a B.Tech Computer Science student and Full Stack Developer focused on building practical web applications.
+
+I enjoy moving between the frontend and backend: shaping interfaces, designing APIs, working with databases, and exploring how services communicate when an application grows beyond a single codebase.
+const amit = {
+  role: "Full Stack Developer",
+  focus: ["MERN Stack", "Backend Engineering", "Microservices", "AI Integration"],
+  currentlyExploring: ["System Design", "Data Structures & Algorithms", "TypeScript", "Cloud Technologies"],
+  mindset: "Learn by building. Improve by experimenting."
+};
+I like understanding how things work under the surface — then turning that understanding into something useful.
+
+02 — What I work with
+A toolkit is always evolving. These are technologies and tools represented in my current development work.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>◈ Languages & web</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=js,ts,c,html,css" alt="JavaScript, TypeScript, C, HTML, CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>◈ Frontend</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=react,vite" alt="React and Vite" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>◈ Backend & APIs</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" /><br />
+      <sub>REST APIs · JWT · Socket.IO · RabbitMQ</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>◈ Databases & data</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis" alt="MongoDB, MySQL and Redis" /><br />
+      <sub>Mongoose · Pinecone</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>◈ DevOps & workflow</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman" alt="Docker, Git, GitHub, GitHub Actions and Postman" /><br />
+      <sub>Render · Nodemon</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>◈ Design & integrations</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=figma,canva" alt="Figma and Canva" /><br />
+      <sub>Gemini API · ImageKit · Cloudinary · Google OAuth</sub>
+    </td>
+  </tr>
+</table>03 — Things I've been building
+I prefer projects that give me room to solve real problems and learn how complete systems fit together.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌁ JobLystic</h3>
+      <sub>AI · CAREER TOOLS · MERN</sub>
+      <p>An AI-powered job analysis platform that analyzes resumes, job descriptions, and self-descriptions to generate personalized interview reports and downloadable resume PDFs.</p>
+      <p><strong>Focus:</strong> AI integration, resume analysis, PDF generation, and service-based architecture.</p>
+      <a href="https://github.com/Amit-Mahaseth/JobLystic">↗ Source code</a> ·
+      <a href="https://joblystic.onrender.com/">↗ Live application</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>♫ Loopify</h3>
+      <sub>REAL-TIME · MUSIC · MICROSERVICES</sub>
+      <p>A Spotify-inspired music streaming platform built with React, Node.js, Express, and MongoDB, with authentication, playlists, artist uploads, and real-time notifications.</p>
+      <p><strong>Focus:</strong> Google OAuth, Socket.IO, RabbitMQ, and Docker-based services.</p>
+      <a href="https://github.com/Amit-Mahaseth/Loopify">↗ Source code</a> ·
+      <a href="https://loopify-frontend-64kj.onrender.com/">↗ Live application</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>▦ ReserveX</h3>
+      <sub>BACKEND · MICROSERVICES · RESERVATIONS</sub>
+      <p>A full-stack reservation management project focused on simplifying booking and reservation workflows through a scalable backend architecture.</p>
+      <p><strong>Focus:</strong> Authentication, account management, and service-oriented backend development.</p>
+      <a href="https://github.com/Amit-Mahaseth/ReserveX">↗ Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌘ More experiments</h3>
+      <sub>LEARNING IN PUBLIC</sub>
+      <p>Smaller builds, coding exercises, and experiments are part of the process too. Explore my repositories to see what I'm learning and building next.</p>
+      <a href="https://github.com/Amit-Mahaseth?tab=repositories">↗ Browse all repositories</a>
+    </td>
+  </tr>
+</table>04 — The current learning queue
+[ IN PROGRESS ]  System Design & scalable architecture
+[ IN PROGRESS ]  Data Structures & Algorithms
+[ EXPLORING   ]  TypeScript
+[ EXPLORING   ]  Cloud technologies
+[ BUILDING    ]  Full-stack and backend-focused projects
+I'm especially interested in understanding the decisions behind reliable systems: API boundaries, data modelling, caching, communication between services, and maintainable code.
+05 — GitHub activity / signal from the commits
+<div align="center">
+  <img
+    src="https://github-readme-stats.shion.dev/api?username=Amit-Mahaseth&show_icons=true&hide_border=true&bg_color=080D18&title_color=A5D8FF&text_color=C7D5E3&icon_color=F0A45D&include_all_commits=true"
+    alt="Amit's GitHub statistics"
+    width="49%"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=Amit-Mahaseth&hide_border=true&background=080D18&ring=A5D8FF&fire=F0A45D&currStreakLabel=A5D8FF&sideLabels=C7D5E3&dates=77869A&currStreakNum=F4F8FF&sideNums=F4F8FF"
+    alt="Amit's GitHub contribution streak"
+    width="49%"
+  />
+</div><div align="center">
+  <img
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=Amit-Mahaseth&layout=compact&hide_border=true&bg_color=080D18&title_color=A5D8FF&text_color=C7D5E3"
+    alt="Most used programming languages"
+    width="48%"
+  />
+</div>06 — A few principles I build by
+Principle	What it means to me
+Understand the why	Learn the reasoning behind tools and architecture, not just the syntax.
+Build to learn	Turn curiosity into working projects and practical experiments.
+Keep it maintainable	Prefer clear structure and code that can evolve.
+Stay curious	Keep exploring, reviewing, and improving.
+07 — Find me around the internet
+<div align="center">  <a href="https://github.com/Amit-Mahaseth">GitHub</a>
+  ·  
+<a href="https://linkedin.com/in/amit-kumar-359b24371">LinkedIn</a>
+  ·  
+<a href="https://x.com/Amit_Mahaseth_">X</a>
+  ·  
+<a href="mailto:amitmahaseth2004@gmail.com">Email</a>
+  
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amit-kumar-359b24371) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Amit_Mahaseth_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amitmahaseth2004@gmail.com) 
+  <img src="https://komarev.com/ghpvc/?username=Amit-Mahaseth&style=flat-square&color=243b53&label=PROFILE+VISITS" alt="Profile visits" /></div><div align="center">  <h3>❄️ Thanks for stopping by.</h3>
+  <p><sub>Somewhere between a blank terminal and the next big idea.</sub></p>
+  <code>while (curious) { keepBuilding(); }</code>  
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Amit-Mahaseth&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Amit-Mahaseth&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Amit-Mahaseth&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Amit-Mahaseth&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Amit-Mahaseth&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=Amit-Mahaseth&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+  <sub>DESIGNED IN THE SPIRIT OF FROSTBYTE · KEEP LEARNING · KEEP SHIPPING</sub>
+</div>
