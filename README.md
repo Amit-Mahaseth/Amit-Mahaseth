@@ -1,7 +1,7 @@
-<!--
+
   FROSTBYTE — GitHub profile README
   Keep this file in the root of the repository named exactly: Amit-Mahaseth
---><div align="center">  <img src="./assets/frostbyte-banner.svg" alt="Frostbyte — Amit Kumar, Full Stack Developer" width="100%" />
+<div align="center">  <img src="frostbyte-banner.svg" alt="Frostbyte — Amit Kumar, Full Stack Developer" width="100%" />
   <h3>❄️ Building through curiosity. Shipping through consistency. ❄️</h3>  <p>
     <a href="https://github.com/Amit-Mahaseth">
       <img src="https://img.shields.io/badge/GitHub-Amit--Mahaseth-17283d?style=flat-square&logo=github&logoColor=eaf8ff" alt="GitHub" />
